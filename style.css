@@ -1,0 +1,33 @@
+.chegara{
+    width: 1160px;
+height: 833px;
+
+border-radius: 40px;
+
+background: #343C56;
+padding: 46px 84px;
+gap: 50px;
+}
+.redbox{
+    text-align: center;
+    
+}
+.img{
+    display: flex;
+    gap: 50px;
+    padding: 68px 1px;
+}
+.redbox2{
+    display: flex;
+    justify-content: space-between;
+}
+.blackbox{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.blackbox2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
